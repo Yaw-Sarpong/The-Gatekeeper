@@ -1,0 +1,4 @@
+- [x] Refactor index.php to mobile-first floating card layout
+- [x] Update HTML structure with new CSS classes (login-card, image-section, form-section)
+- [x] Implement mobile-first CSS with responsive breakpoints
+- [x] Test responsiveness and layout (opened in browser for visual verification)
